@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NEXORA RADAR AI PRO</string>
+    <string name="app_tagline">উন্নত মার্কেট ইন্টেলিজেন্স</string>
+    <string name="floating_title">NEXORA RADAR AI</string>
+    <string name="disclaimer_short">শুধুমাত্র শিক্ষামূলক বিশ্লেষণ। কোনো লাভের নিশ্চয়তা দেয় না বা ট্রেড করে না।</string>
+    <string name="notification_channel_name">রাডার ওভারলে সার্ভিস</string>
+    <string name="notification_channel_desc">ব্যবহারকারীর অনুমতিতে ফ্লোটিং এআই রাডার সচল রাখে</string>
+    <string name="notification_service_title">NEXORA RADAR AI PRO চালু আছে</string>
+    <string name="notification_service_body">ফ্লোটিং মার্কেট অ্যাসিস্ট্যান্ট প্রস্তুত</string>
+    <string name="state_idle">নিষ্ক্রিয়</string>
+    <string name="state_analyzing">বিশ্লেষণ চলছে...</string>
+    <string name="state_scan_complete">স্ক্যান সম্পন্ন</string>
+    <string name="state_wait">অপেক্ষা করুন</string>
+    <string name="state_data_unavailable">ডেটা উপলব্ধ নয়</string>
+    <string name="signal_bullish">ঊর্ধ্বমুখী (BULLISH)</string>
+    <string name="signal_bearish">নিম্নমুখী (BEARISH)</string>
+    <string name="signal_sideways">সমান্তরাল (SIDEWAYS)</string>
+    <string name="signal_wait">অপেক্ষা (WAIT)</string>
+</resources>

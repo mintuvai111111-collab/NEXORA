@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NEXORA RADAR AI PRO</string>
+    <string name="app_tagline">Advanced Market Intelligence</string>
+    <string name="floating_title">NEXORA RADAR AI</string>
+    <string name="disclaimer_short">Educational market analysis only. Never guarantees profits or executes trades.</string>
+    <string name="notification_channel_name">Radar Overlay Service</string>
+    <string name="notification_channel_desc">Keeps the user-controlled floating AI radar assistant active</string>
+    <string name="notification_service_title">NEXORA RADAR AI PRO Active</string>
+    <string name="notification_service_body">Floating market intelligence overlay is ready</string>
+    <string name="state_idle">IDLE</string>
+    <string name="state_analyzing">ANALYZING...</string>
+    <string name="state_scan_complete">SCAN COMPLETE</string>
+    <string name="state_wait">WAIT</string>
+    <string name="state_data_unavailable">DATA UNAVAILABLE</string>
+    <string name="signal_bullish">BULLISH</string>
+    <string name="signal_bearish">BEARISH</string>
+    <string name="signal_sideways">SIDEWAYS</string>
+    <string name="signal_wait">WAIT</string>
+</resources>
